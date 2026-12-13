@@ -183,11 +183,11 @@ def ajax_creator(request):
                                           loyalty=loyalty, shield_value=shield):
                     return JsonResponse({'message': 'SUCCESS', 'new_src': output_src})
             return JsonResponse(
-                {'message': 'Failed - invalid parameters.', 'new_src': '/static/images/CardImages/Nazdreg.jpg'})
+                {'message': 'Failed - invalid parameters.', 'new_src': 'https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Nazdreg.png'})
         except Exception as e:
             print(e)
         return JsonResponse(
-            {'message': 'Failed - error during processing.', 'new_src': '/static/images/CardImages/Nazdreg.jpg'})
+            {'message': 'Failed - error during processing.', 'new_src': 'https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Nazdreg.png'})
     return render(request, 'cards/card_creator.html', {})
 
 
@@ -237,7 +237,7 @@ def deck_printout_import_ajax(request):
                     card_srcs.append(image_name)
                     toggles.append(toggle_value)
                 if i == 0:
-                    card_srcs.append(image_name.replace(".jpg", "_bloodied.jpg"))
+                    card_srcs.append(image_name.replace(".png", "_bloodied.png"))
                     toggles.append("bloody")
             return JsonResponse({'message': 'Deck found', "img_srcs": card_srcs, "toggles": toggles})
     except Exception as e:

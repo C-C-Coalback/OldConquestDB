@@ -453,7 +453,7 @@
                             }
                             img_link = "/cards/" + image_names[i] + "/";
                             stored_image_links[pageCount].push(img_link);
-                            img_src ="/static/images/CardImages/" + image_names[i] + ".jpg";
+                            img_src ="https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/" + image_names[i] + ".png";
                             stored_image_names[pageCount].push(img_src);
                             if (pageCount === 0) {
                                 new_string += `<a href=`

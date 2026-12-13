@@ -24,13 +24,13 @@
         <input id="toggle-way-cards-viewed" type="button" value="Show Images" onclick="toggleDeckImages(this);">
         <div id="image-deck-build">
             <div id="warlord-image-header-card">
-                <img src="/static/images/CardImages/Cardback.jpg" style="opacity:0.0" class="db-image">
+                <img src="https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Cardback.png" style="opacity:0.0" class="db-image">
             </div>
             <div id="synapse-image-header-card">
-                <img src="/static/images/CardImages/Cardback.jpg" style="opacity:0.0" class="db-image">
+                <img src="https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Cardback.png" style="opacity:0.0" class="db-image">
             </div>
             <div id="pledge-image-header-card">
-                <img src="/static/images/CardImages/Cardback.jpg" style="opacity:0.0" class="db-image">
+                <img src="https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Cardback.png" style="opacity:0.0" class="db-image">
             </div>
             <div id="images-details">Details<br>
                 <label for="name-deck-image">Name:</label>
@@ -74,9 +74,9 @@
             </div>
         </div>
         <div id="auto-deck-build">
-            <div id="warlord-card" class="poster-card"><img id="Nazdreg" src="/static/images/CardImages/Cardback.jpg" style="opacity:0.0" class="db-image"></div>
-            <div id="synapse-card" class="poster-card"><img id="Cardback" src="/static/images/CardImages/Cardback.jpg" style="opacity:0.0" class="db-image"></div>
-            <div id="pledge-card" class="poster-card"><img id="Cardback_Two" src="/static/images/CardImages/Cardback.jpg" style="opacity:0.0" class="db-image"></div>
+            <div id="warlord-card" class="poster-card"><img id="Nazdreg" src="https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Cardback.png" style="opacity:0.0" class="db-image"></div>
+            <div id="synapse-card" class="poster-card"><img id="Cardback" src="https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Cardback.png" style="opacity:0.0" class="db-image"></div>
+            <div id="pledge-card" class="poster-card"><img id="Cardback_Two" src="https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Cardback.png" style="opacity:0.0" class="db-image"></div>
             <div id="details">Details<br>
                 <label for="name-deck">Name:</label>
                 <input id="name-deck" type="search" size="28"><div style="display: inline-block; margin-left: 4px;" data-toggle="tooltip" title="Maximum 29 characters."><u>?</u></div><br>
@@ -321,39 +321,39 @@
         </div>
     </div>
 </div>
-<img id="cursor-follower" src="/static/images/CardImages/Cardback.jpg">
+<img id="cursor-follower" src="https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Cardback.png">
 <script>
 
     $(function () {
         $('[data-toggle="tooltip"]').tooltip({ boundary: 'window' })
     })
-    const pledges_array = ["/static/images/CardImages/Anvil_Strike_Force.jpg",
-                           "/static/images/CardImages/Gladius_Strike_Force.jpg",
-                           "/static/images/CardImages/Talon_Strike_Force.jpg",
-                           "/static/images/CardImages/Holy_Crusade.jpg",
-                           "/static/images/CardImages/Munitorum_Support.jpg",
-                           "/static/images/CardImages/Senatorum_Directives.jpg",
-                           "/static/images/CardImages/WAAAGH!_Arbuttz.jpg",
-                           "/static/images/CardImages/WAAAGH!_Zanzag.jpg",
-                           "/static/images/CardImages/WAAAGH!_Ungskar.jpg",
-                           "/static/images/CardImages/Dark_Allegiance.jpg",
-                           "/static/images/CardImages/Myriad_Excesses.jpg",
-                           "/static/images/CardImages/Unstoppable_Tide.jpg",
-                           "/static/images/CardImages/Prophets_of_Flesh.jpg",
-                           "/static/images/CardImages/The_Broken_Sigil.jpg",
-                           "/static/images/CardImages/The_Flayed_Mask.jpg",
-                           "/static/images/CardImages/Children_of_the_Stars.jpg",
-                           "/static/images/CardImages/Followers_of_Asuryan.jpg",
-                           "/static/images/CardImages/Ghosts_of_Cegorach.jpg",
-                           "/static/images/CardImages/Bork'an_Sept.jpg",
-                           "/static/images/CardImages/Dal'yth_Sept.jpg",
-                           "/static/images/CardImages/Vior'la_Sept.jpg",
-                           "/static/images/CardImages/Hive_Fleet_Behemoth.jpg",
-                           "/static/images/CardImages/Hive_Fleet_Kraken.jpg",
-                           "/static/images/CardImages/Hive_Fleet_Leviathan.jpg",
-                           "/static/images/CardImages/Maynarkh_Dynasty.jpg",
-                           "/static/images/CardImages/Novokh_Dynasty.jpg",
-                           "/static/images/CardImages/Sautekh_Dynasty.jpg"];
+    const pledges_array = ["https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Anvil_Strike_Force.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Gladius_Strike_Force.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Talon_Strike_Force.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Holy_Crusade.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Munitorum_Support.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Senatorum_Directives.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/WAAAGH!_Arbuttz.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/WAAAGH!_Zanzag.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/WAAAGH!_Ungskar.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Dark_Allegiance.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Myriad_Excesses.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Unstoppable_Tide.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Prophets_of_Flesh.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/The_Broken_Sigil.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/The_Flayed_Mask.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Children_of_the_Stars.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Followers_of_Asuryan.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Ghosts_of_Cegorach.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Bork'an_Sept.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Dal'yth_Sept.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Vior'la_Sept.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Hive_Fleet_Behemoth.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Hive_Fleet_Kraken.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Hive_Fleet_Leviathan.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Maynarkh_Dynasty.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Novokh_Dynasty.png",
+                           "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Sautekh_Dynasty.png"];
 
     const input1 = document.getElementById('name-deck');
     const input2 = document.getElementById('name-deck-image');
@@ -472,14 +472,14 @@
     }
 
     function clearSynapse() {
-        document.getElementById('synapse-image-header-card').innerHTML = `<img src="/static/images/CardImages/Cardback.jpg" style="opacity:0.0" class="db-image">`;
-        document.getElementById('synapse-card').innerHTML = `<img id="Cardback" src="/static/images/CardImages/Cardback.jpg" style="opacity:0.0" class="db-image">`;
+        document.getElementById('synapse-image-header-card').innerHTML = `<img src="https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Cardback.png" style="opacity:0.0" class="db-image">`;
+        document.getElementById('synapse-card').innerHTML = `<img id="Cardback" src="https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Cardback.png" style="opacity:0.0" class="db-image">`;
         clearImg();
     }
 
     function clearPledge() {
-        document.getElementById('pledge-image-header-card').innerHTML = `<img src="/static/images/CardImages/Cardback.jpg" style="opacity:0.0" class="db-image">`;
-        document.getElementById('pledge-card').innerHTML = `<img id="Cardback_Two" src="/static/images/CardImages/Cardback.jpg" style="opacity:0.0" class="db-image">`;
+        document.getElementById('pledge-image-header-card').innerHTML = `<img src="https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Cardback.png" style="opacity:0.0" class="db-image">`;
+        document.getElementById('pledge-card').innerHTML = `<img id="Cardback_Two" src="https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Cardback.png" style="opacity:0.0" class="db-image">`;
         cards_in_deck = cards_in_deck - 1;
         update_card_count_div();
         clearImg();
@@ -669,7 +669,7 @@
 
     function clearImg() {
         cursor_img = document.getElementById("cursor-follower");
-        cursor_img.src = "/static/images/CardImages/Cardback.jpg";
+        cursor_img.src = "/https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Cardback.png";
         cursor_img.style.display = "none";
     }
 
@@ -681,7 +681,7 @@
     sent_warlord = sent_warlord.replace(new RegExp("&"+"#"+"x27;", "g"), "'");
     if (sent_warlord !== "") {
         name_warlord = sent_warlord.split('_').join(' ');
-        var route = "/static/images/CardImages/" + name_warlord.split(' ').join('_') + ".jpg";
+        var route = "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/" + name_warlord.split(' ').join('_') + ".png";
         route = route.replaceAll(":", "");
         document.getElementById('warlord-image-header-card').innerHTML = `<img src=` + route + ` class="db-image" onmouseenter="showImg(this)" onmouseleave="clearImg()" data-src=` + route + `>`;
         document.getElementById('warlord-card').innerHTML = `<img id=` + name_warlord.split(' ').join('_') + ` src=` + route + ` class="db-image" onmouseenter="showImg(this)" onmouseleave="clearImg()" data-src=` + route + `>`;
@@ -709,7 +709,7 @@
             document.getElementById('ally-image').value = ally;
             document.getElementById('ally').value = ally;
         }
-        var route = "/static/images/CardImages/" + name_warlord.split(' ').join('_') + ".jpg";
+        var route = "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/" + name_warlord.split(' ').join('_') + ".png";
         route = route.replaceAll(":", "");
         route = route.replaceAll("\"", "");
         document.getElementById('warlord-image-header-card').innerHTML = `<img src=` + route + ` class="db-image" onmouseenter="showImg(this)" onmouseleave="clearImg()" data-src=` + route + `>`;
@@ -779,13 +779,13 @@
         }
         if (synapse_cards.length === 1) {
             var synapseName = synapse_cards[0].slice(3).split(' ').join('_');
-            route = "/static/images/CardImages/" + synapseName + ".jpg";
+            route = "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/" + synapseName + ".png";
             document.getElementById('synapse-image-header-card').innerHTML = `<img id=` + synapseName + ` src=` + route + ` class="db-image" onmouseenter="showImg(this)" onmouseleave="clearImg()" onclick="clearSynapse()" data-src=` + route + `>`
             document.getElementById('synapse-card').innerHTML = `<img id=` + synapseName + ` src=` + route + ` class="db-image" onmouseenter="showImg(this)" onmouseleave="clearImg()" onclick="clearSynapse()" data-src=` + route + `>`
         }
         if (pledge_card !== "" && pledge_card !== "----------------------------------------------------------------------") {
             pledge_card = pledge_card.split(' ').join('_');
-            route = "/static/images/CardImages/" + pledge_card + ".jpg";
+            route = "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/" + pledge_card + ".png";
             cards_in_deck = cards_in_deck + 1;
             document.getElementById('pledge-image-header-card').innerHTML = `<img id=` + pledge_card + ` src=` + route + ` class="db-image" onmouseenter="showImg(this)" onmouseleave="clearImg()" onclick="clearPledge()" data-src=` + route + `>`
             document.getElementById('pledge-card').innerHTML = `<img id=` + pledge_card + ` src=` + route + ` class="db-image" onmouseenter="showImg(this)" onmouseleave="clearImg()" onclick="clearPledge()" data-src=` + route + `>`
@@ -1157,7 +1157,7 @@
             var sig_copies = signature_squad[i][0];
             var sig_card_name = signature_squad[i].slice(3);
             var sig_image_name = sig_card_name.split(' ').join('_');
-            var img_src = "/static/images/CardImages/" + sig_image_name + ".jpg";
+            var img_src = "/https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/" + sig_image_name + ".png";
             var cardName = sig_card_name;
             var idName = sig_card_name.split(' ').join('_');
             var countName = idName + "-Count";
@@ -1196,7 +1196,7 @@
     function addCard(card_type, cardName) {
         var idName = cardName.split(' ').join('_');
         var clusterName = cardName.split(' ').join('_') + "-Cluster";
-        var img_src = "/static/images/CardImages/" + idName + ".jpg";
+        var img_src = "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/" + idName + ".png";
         var countName = idName + "-Count";
         var holderName = idName + "-Holder";
         var e = document.getElementById(countName);
@@ -1302,14 +1302,14 @@
                     name_warlord = response.warlord;
                     name_warlord = name_warlord.replace(/"/g, '');
                     name_warlord = name_warlord.replace(":", '');
-                    route = "/static/images/CardImages/" + name_warlord.split(' ').join('_') + ".jpg";
+                    route = "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/" + name_warlord.split(' ').join('_') + ".png";
                     notCheckedAlly();
                     document.getElementById('warlord-card').innerHTML = `<img id=` + name_warlord.split(' ').join('_') + ` src=` + route + ` class="db-image" onmouseenter="showImg(this)" onmouseleave="clearImg()" data-src=` + route + `>`
                     document.getElementById('warlord-image-header-card').innerHTML = `<img src=` + route + ` class="db-image" onmouseenter="showImg(this)" onmouseleave="clearImg()" data-src=` + route + `>`
-                    document.getElementById('synapse-card').innerHTML = `<img id="Cardback" src="/static/images/CardImages/Cardback.jpg" style="opacity:0.0" class="db-image">`
-                    document.getElementById('synapse-image-header-card').innerHTML = `<img src="/static/images/CardImages/Cardback.jpg" style="opacity:0.0" class="db-image">`
-                    document.getElementById('pledge-card').innerHTML = `<img id="Cardback_Two" src="/static/images/CardImages/Cardback.jpg" style="opacity:0.0" class="db-image">`
-                    document.getElementById('pledge-image-header-card').innerHTML = `<img src="/static/images/CardImages/Cardback.jpg" style="opacity:0.0" class="db-image">`
+                    document.getElementById('synapse-card').innerHTML = `<img id="Cardback" src="https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Cardback.png" style="opacity:0.0" class="db-image">`
+                    document.getElementById('synapse-image-header-card').innerHTML = `<img src="https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Cardback.png" style="opacity:0.0" class="db-image">`
+                    document.getElementById('pledge-card').innerHTML = `<img id="Cardback_Two" src="https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Cardback.png" style="opacity:0.0" class="db-image">`
+                    document.getElementById('pledge-image-header-card').innerHTML = `<img src="https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Cardback.png" style="opacity:0.0" class="db-image">`
                     signature_squad = response.sig_squad;
                     addSigSquad(signature_squad);
                 } else if (message === "ADDCARD") {
@@ -1317,12 +1317,12 @@
                     var cardName = response.card_name;
                     if (card_type === "Synapse") {
                         var synapseName = cardName.split(' ').join('_');
-                        route = "/static/images/CardImages/" + synapseName + ".jpg";
+                        route = "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/" + synapseName + ".png";
                         document.getElementById('synapse-image-header-card').innerHTML = `<img src=` + route + ` class="db-image" onmouseenter="showImg(this)" onmouseleave="clearImg()" onclick="clearSynapse()" data-src=` + route + `>`
                         document.getElementById('synapse-card').innerHTML = `<img id=` + synapseName + ` src=` + route + ` class="db-image" onmouseenter="showImg(this)" onmouseleave="clearImg()" onclick="clearSynapse()" data-src=` + route + `>`
                     } else if (card_type === "Pledge") {
                         var pledgeName = cardName.split(' ').join('_');
-                        route = "/static/images/CardImages/" + pledgeName + ".jpg";
+                        route = "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/" + pledgeName + ".png";
                         const previous_pledge_name = document.getElementById("pledge-card").children[0].id;
                         if (previous_pledge_name === "Cardback_Two") {
                             cards_in_deck = cards_in_deck + 1;
@@ -1475,7 +1475,7 @@
                         }
                         img_link = "/cards/" + image_names[i] + "/";
                         stored_image_links[pageCount].push(img_link);
-                        img_src ="/static/images/CardImages/" + image_names[i] + ".jpg";
+                        img_src = "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/" + image_names[i] + ".png";
                         stored_image_names[pageCount].push(img_src);
                         stored_card_names[pageCount].push(card_names[i]);
                         stored_card_types[pageCount].push(card_types[i]);

@@ -120,7 +120,7 @@
                 </div>
             </div>
         </div>
-        <img id="cursor-follower" src="/static/images/CardImages/Cardback.jpg">
+        <img id="cursor-follower" src="https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Cardback.png">
     {% else %}
         <h2>deck not found</h2>
     {% endif %}
@@ -150,13 +150,13 @@
     }
     function clearImg() {
         cursor_img = document.getElementById("cursor-follower");
-        cursor_img.src = "/static/images/CardImages/Cardback.jpg";
+        cursor_img.src = "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Cardback.png";
         cursor_img.style.display = "none";
     }
 
     function convertNameToImg(cardName) {
-        var imgSrc = "/static/images/CardImages/";
-        imgSrc = imgSrc + cardName.replaceAll(" ", "_") + ".jpg"
+        var imgSrc = "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/";
+        imgSrc = imgSrc + cardName.replaceAll(" ", "_") + ".png"
         return imgSrc;
     }
 

@@ -7,8 +7,8 @@
     <div class="header-card-area no-print">
         <h1>Add cards to the box below via the search function.</h1>
         <button style="color:black;" onclick="window.print()">Print Cards</button>
-        <button style="color:black;" onclick="addCardToPrintoutArea('/static/images/CardImages/Cardback.jpg', '')">Add Cardback</button>
-        <button style="color:black;" onclick="addTokenCardToPrintoutArea('/static/images/CardImages/Cardback.jpg')">Add Token Cardback</button>
+        <button style="color:black;" onclick="addCardToPrintoutArea('https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Cardback.png', '')">Add Cardback</button>
+        <button style="color:black;" onclick="addTokenCardToPrintoutArea('https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/Cardback.png')">Add Token Cardback</button>
         <br>
         <input type="text" id="deck-key-input">
         <button style="color:black;" onclick="importDeckWithKey()">Import with Deck Key</button>
@@ -276,7 +276,7 @@
         var current_high_match = 0;
         var stored_image_names = [];
         var stored_toggles = [];
-        var token_cards = ["Snotlings.jpg", "Cultist.jpg", "Guardsman.jpg", "Khymera.jpg", "Termagant.jpg"]
+        var token_cards = ["Snotlings.png", "Cultist.png", "Guardsman.png", "Khymera.png", "Termagant.png"]
         const cards_required_for_extra_buttons = 6;
 
         function toggleBloodied(el) {
@@ -286,7 +286,7 @@
             if (imgEl.src.includes("_bloodied")) {
                 imgEl.src = imgEl.src.replace("_bloodied", "");
             } else {
-                imgEl.src = imgEl.src.replace(".jpg", "_bloodied.jpg");
+                imgEl.src = imgEl.src.replace(".png", "_bloodied.png");
             }
         }
 
@@ -296,7 +296,7 @@
             if (imgEl.src.includes("_apoka")) {
                 imgEl.src = imgEl.src.replace("_apoka", "");
             } else {
-                imgEl.src = imgEl.src.replace(".jpg", "_apoka.jpg");
+                imgEl.src = imgEl.src.replace(".png", "_apoka.png");
             }
         }
 
@@ -591,7 +591,7 @@
                                 stored_image_names.push([]);
                                 stored_toggles.push([]);
                             }
-                            img_src ="/static/images/CardImages/" + image_names[i] + ".jpg";
+                            img_src ="https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/" + image_names[i] + ".png";
                             let toggle = "";
                             if (card_types[i] === "Warlord") {
                                 toggle = "bloody";
