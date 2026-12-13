@@ -710,8 +710,9 @@
             document.getElementById('ally-image').value = ally;
             document.getElementById('ally').value = ally;
         }
-        var route = "https://s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/" + name_warlord.split(' ').join('_') + ".png";
+        var route = "s3.us-east-1.amazonaws.com/images.conquestdb.com/CardImages/" + name_warlord.split(' ').join('_') + ".png";
         route = route.replaceAll(":", "");
+        route = "https://" + route;
         route = route.replaceAll("\"", "");
         document.getElementById('warlord-image-header-card').innerHTML = `<img src=` + route + ` class="db-image" onmouseenter="showImg(this)" onmouseleave="clearImg()" data-src=` + route + `>`;
         document.getElementById('warlord-card').innerHTML = `<img id=` + name_warlord.split(' ').join('_') + ` src=` + route + ` class="db-image" onmouseenter="showImg(this)" onmouseleave="clearImg()" data-src=` + route + `>`;
