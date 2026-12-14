@@ -135,7 +135,7 @@
         {% for name, time, text, id in comments %}
         <div class="comment-class">
             <div class="comment-name">
-                <img class="comment-avatar" src="/media/{{ name }}.png" onerror="this.onerror=null; this.src='/static/images/defaultprofile.jpg'">
+                <img class="comment-avatar" src="/media/{{ name }}.jpg" onerror="this.onerror=null; this.src='/static/images/defaultprofile.jpg'">
                 <p><a href="/users/{{ name }}/">{{ name }}</a><br>{{ time }}</p>
             </div>
             <h3 class="comment-content"> {{ text|linebreaks }}</h3>
